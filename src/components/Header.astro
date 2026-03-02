@@ -1,0 +1,75 @@
+---
+---
+
+<header class="sticky top-0 z-50 w-full border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16">
+      <!-- Logo -->
+      <div class="flex-shrink-0">
+        <a href="/" class="text-lg sm:text-xl font-bold text-primary">Avarian</a>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-6 lg:gap-8">
+        <a href="/#hero" class="text-sm font-medium text-foreground hover:text-primary transition-colors">Home</a>
+        <a href="/#services" class="text-sm font-medium text-foreground hover:text-primary transition-colors">Services</a>
+        <a href="/#destinations" class="text-sm font-medium text-foreground hover:text-primary transition-colors">Destinations</a>
+        <a href="/#process" class="text-sm font-medium text-foreground hover:text-primary transition-colors">Process</a>
+        <a href="/#testimonials" class="text-sm font-medium text-foreground hover:text-primary transition-colors">Testimonials</a>
+        <a href="/#about" class="text-sm font-medium text-foreground hover:text-primary transition-colors">About</a>
+        <a href="/#contact" class="text-sm font-medium text-foreground hover:text-primary transition-colors">Contact</a>
+      </nav>
+
+      <!-- CTA Button -->
+      <div class="flex-shrink-0">
+        <a href="/#contact" class="hidden sm:inline-flex items-center justify-center px-3 sm:px-4 py-2 rounded-lg bg-primary text-primary-foreground font-medium hover:bg-primary/90 transition-colors text-xs sm:text-sm whitespace-nowrap">
+          Book Consultation
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button
+        id="mobile-menu-btn"
+        class="md:hidden flex items-center justify-center w-10 h-10 rounded-lg text-foreground hover:bg-muted transition-colors"
+        aria-label="Toggle menu"
+      >
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Menu -->
+    <nav id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-border">
+      <a href="/#hero" class="block px-4 py-2 text-sm font-medium text-foreground hover:text-primary hover:bg-muted rounded transition-colors">Home</a>
+      <a href="/#services" class="block px-4 py-2 text-sm font-medium text-foreground hover:text-primary hover:bg-muted rounded transition-colors">Services</a>
+      <a href="/#destinations" class="block px-4 py-2 text-sm font-medium text-foreground hover:text-primary hover:bg-muted rounded transition-colors">Destinations</a>
+      <a href="/#process" class="block px-4 py-2 text-sm font-medium text-foreground hover:text-primary hover:bg-muted rounded transition-colors">Process</a>
+      <a href="/#testimonials" class="block px-4 py-2 text-sm font-medium text-foreground hover:text-primary hover:bg-muted rounded transition-colors">Testimonials</a>
+      <a href="/#about" class="block px-4 py-2 text-sm font-medium text-foreground hover:text-primary hover:bg-muted rounded transition-colors">About</a>
+      <a href="/#contact" class="block px-4 py-2 text-sm font-medium text-foreground hover:text-primary hover:bg-muted rounded transition-colors">Contact</a>
+      <a href="/#contact" class="block mx-4 mt-2 px-4 py-2 rounded-lg bg-primary text-primary-foreground font-medium hover:bg-primary/90 transition-colors text-sm text-center">
+        Book Consultation
+      </a>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const menuBtn = document.getElementById('mobile-menu-btn');
+  const menu = document.getElementById('mobile-menu');
+
+  if (menuBtn && menu) {
+    menuBtn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+
+    // Close menu when a link is clicked
+    const menuLinks = menu.querySelectorAll('a');
+    menuLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        menu.classList.add('hidden');
+      });
+    });
+  }
+</script>

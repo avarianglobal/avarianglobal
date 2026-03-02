@@ -1,0 +1,537 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import RequiredB12HeadScripts from '../components/RequiredB12HeadScripts.astro'
+import RequiredB12FooterScripts from '../components/RequiredB12FooterScripts.astro'
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <title>Avarian Global Network - Study Abroad Consultancy</title>
+    <meta name="description" content="Premier education consultancy helping students achieve their dreams of studying abroad with expert counseling, university applications, visa assistance, and career guidance." />
+    <RequiredB12HeadScripts />
+  </head>
+
+  <body>
+    <Header />
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-amber-50 py-12 sm:py-16 md:py-32">
+      <div class="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full -mr-48 -mt-48"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12 items-center">
+          <!-- Left: Text Content -->
+          <div>
+            <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-4 sm:mb-6 leading-tight">
+              Achieve Your Dream of Studying Abroad
+            </h1>
+            <p class="text-base sm:text-lg md:text-xl text-muted-foreground mb-4 sm:mb-6">
+              Avarian Global Network is a premier education consultancy dedicated to helping students achieve their dreams of studying abroad.
+            </p>
+            <p class="text-sm sm:text-base md:text-lg text-muted-foreground mb-6 sm:mb-8">
+              We provide expert counseling, university application support, visa assistance, and career guidance for top institutions worldwide.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-3 sm:gap-4">
+              <a href="/#contact" class="inline-flex items-center justify-center px-5 sm:px-8 py-2.5 sm:py-3 rounded-lg bg-primary text-primary-foreground font-semibold hover:bg-primary/90 transition-colors text-sm sm:text-base">
+                Start Your Journey
+              </a>
+              <a href="/#contact" class="inline-flex items-center justify-center px-5 sm:px-8 py-2.5 sm:py-3 rounded-lg border-2 border-primary text-primary font-semibold hover:bg-primary/5 transition-colors text-sm sm:text-base">
+                Talk to Consultant
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Hero Image -->
+          <div class="relative mt-8 sm:mt-0">
+            <img
+              src="https://cdn.b12.io/client_media/PSlJIrsc/ae34afce-1217-11f1-965f-0242ac110002-GP8f9EeyIxc13V3BrETPr.jpg"
+              alt="Diverse students studying at university campus"
+              class="w-full h-auto rounded-xl sm:rounded-2xl shadow-lg sm:shadow-2xl"
+            />
+            <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-primary/10 to-transparent rounded-xl sm:rounded-2xl"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-12 sm:py-16 md:py-32 bg-background">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10 sm:mb-16">
+          <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-3 sm:mb-4">What We Do</h2>
+          <p class="text-sm sm:text-base md:text-lg text-muted-foreground max-w-2xl mx-auto px-2">
+            We provide expert counseling, university application support, visa assistance, and career guidance.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-8">
+          <!-- Service 1: Counseling -->
+          <div class="bg-card rounded-xl sm:rounded-2xl p-5 sm:p-8 shadow-md hover:shadow-lg sm:hover:shadow-xl sm:hover:translate-y-[-4px] transition-all border border-border">
+            <div class="w-14 h-14 sm:w-16 sm:h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-4 sm:mb-6">
+              <img
+                src="https://cdn.b12.io/client_media/PSlJIrsc/ae4e7358-1217-11f1-900e-0242ac110002-SY3fRMBHNvvwqniN_p4g_.jpg"
+                alt="Counseling icon"
+                class="w-full h-full"
+              />
+            </div>
+            <h3 class="text-lg sm:text-2xl font-bold text-foreground mb-2 sm:mb-3">Counseling</h3>
+            <p class="text-xs sm:text-base text-muted-foreground">
+              Expert guidance to navigate your study abroad journey with personalized support and mentorship.
+            </p>
+          </div>
+
+          <!-- Service 2: University Application -->
+          <div class="bg-card rounded-xl sm:rounded-2xl p-5 sm:p-8 shadow-md hover:shadow-lg sm:hover:shadow-xl sm:hover:translate-y-[-4px] transition-all border border-border">
+            <div class="w-14 h-14 sm:w-16 sm:h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-4 sm:mb-6">
+              <img
+                src="https://cdn.b12.io/client_media/PSlJIrsc/ae2edb2a-1217-11f1-b614-0242ac110002-VL_Ps7iG6rlP8XPtwC6-z.jpg"
+                alt="Application support icon"
+                class="w-full h-full"
+              />
+            </div>
+            <h3 class="text-lg sm:text-2xl font-bold text-foreground mb-2 sm:mb-3">University Applications</h3>
+            <p class="text-xs sm:text-base text-muted-foreground">
+              Comprehensive assistance with application preparation, essay writing, and submission to universities.
+            </p>
+          </div>
+
+          <!-- Service 3: Visa Assistance -->
+          <div class="bg-card rounded-xl sm:rounded-2xl p-5 sm:p-8 shadow-md hover:shadow-lg sm:hover:shadow-xl sm:hover:translate-y-[-4px] transition-all border border-border">
+            <div class="w-14 h-14 sm:w-16 sm:h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-4 sm:mb-6">
+              <img
+                src="https://cdn.b12.io/client_media/PSlJIrsc/ae5eb2bc-1217-11f1-b225-0242ac110002-gTq4Xzzy1ltZu2D7ERAG8.jpg"
+                alt="Visa assistance icon"
+                class="w-full h-full"
+              />
+            </div>
+            <h3 class="text-lg sm:text-2xl font-bold text-foreground mb-2 sm:mb-3">Visa Assistance</h3>
+            <p class="text-xs sm:text-base text-muted-foreground">
+              Complete visa processing support including documentation, interview preparation, and follow-up.
+            </p>
+          </div>
+
+          <!-- Service 4: Career Guidance -->
+          <div class="bg-card rounded-xl sm:rounded-2xl p-5 sm:p-8 shadow-md hover:shadow-lg sm:hover:shadow-xl sm:hover:translate-y-[-4px] transition-all border border-border">
+            <div class="w-14 h-14 sm:w-16 sm:h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-4 sm:mb-6">
+              <img
+                src="https://cdn.b12.io/client_media/PSlJIrsc/ae2ec120-1217-11f1-be1e-0242ac110002-Thb-HAQHTso4jqvWVYbT-.jpg"
+                alt="Career guidance icon"
+                class="w-full h-full"
+              />
+            </div>
+            <h3 class="text-lg sm:text-2xl font-bold text-foreground mb-2 sm:mb-3">Career Guidance</h3>
+            <p class="text-xs sm:text-base text-muted-foreground">
+              Strategic career planning and internship opportunities to launch a successful international career.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="py-12 sm:py-16 md:py-32 bg-gradient-to-br from-primary/5 to-accent/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10 sm:mb-16">
+          <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-3 sm:mb-4">Study Worldwide</h2>
+          <p class="text-xs sm:text-base md:text-lg text-muted-foreground max-w-2xl mx-auto px-2">
+            Our consultants assist in navigating top institutions worldwide, specializing in multiple destinations.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4 lg:gap-6">
+          <!-- Australia -->
+          <div class="bg-card rounded-lg sm:rounded-xl p-4 sm:p-6 shadow-md hover:shadow-lg sm:hover:shadow-xl transition-shadow border border-border text-center">
+            <img
+              src="https://cdn.b12.io/client_media/PSlJIrsc/ae5a6b88-1217-11f1-91cc-0242ac110002-xIbhOo-wD_a9E1qp_MD_c.jpg"
+              alt="Australia flag"
+              class="w-16 h-16 sm:w-24 sm:h-24 mx-auto mb-2 sm:mb-4"
+            />
+            <h3 class="text-base sm:text-lg font-bold text-foreground mb-1 sm:mb-2">Australia</h3>
+            <p class="text-xs sm:text-sm text-muted-foreground mb-2 sm:mb-4 hidden sm:block">World-class universities and vibrant student life</p>
+            <a href="/#contact" class="text-primary font-semibold hover:text-primary/80 transition-colors text-xs sm:text-sm">Explore →</a>
+          </div>
+
+          <!-- Canada -->
+          <div class="bg-card rounded-lg sm:rounded-xl p-4 sm:p-6 shadow-md hover:shadow-lg sm:hover:shadow-xl transition-shadow border border-border text-center">
+            <img
+              src="https://cdn.b12.io/client_media/PSlJIrsc/ae3fdaf4-1217-11f1-ba81-0242ac110002-v0yG1aq0WSeCc9Wx1hOhk.jpg"
+              alt="Canada flag"
+              class="w-16 h-16 sm:w-24 sm:h-24 mx-auto mb-2 sm:mb-4"
+            />
+            <h3 class="text-base sm:text-lg font-bold text-foreground mb-1 sm:mb-2">Canada</h3>
+            <p class="text-xs sm:text-sm text-muted-foreground mb-2 sm:mb-4 hidden sm:block">Quality education with excellent work opportunities</p>
+            <a href="/#contact" class="text-primary font-semibold hover:text-primary/80 transition-colors text-xs sm:text-sm">Explore →</a>
+          </div>
+
+          <!-- United States -->
+          <div class="bg-card rounded-lg sm:rounded-xl p-4 sm:p-6 shadow-md hover:shadow-lg sm:hover:shadow-xl transition-shadow border border-border text-center">
+            <img
+              src="https://cdn.b12.io/client_media/PSlJIrsc/b043f781-1217-11f1-8de8-0242ac110002-c6pjxvRGYhnbvwhlkiYNi.jpg"
+              alt="United States flag"
+              class="w-16 h-16 sm:w-24 sm:h-24 mx-auto mb-2 sm:mb-4"
+            />
+            <h3 class="text-base sm:text-lg font-bold text-foreground mb-1 sm:mb-2">USA</h3>
+            <p class="text-xs sm:text-sm text-muted-foreground mb-2 sm:mb-4 hidden sm:block">Prestigious institutions and diverse academic programs</p>
+            <a href="/#contact" class="text-primary font-semibold hover:text-primary/80 transition-colors text-xs sm:text-sm">Explore →</a>
+          </div>
+
+          <!-- United Kingdom -->
+          <div class="bg-card rounded-lg sm:rounded-xl p-4 sm:p-6 shadow-md hover:shadow-lg sm:hover:shadow-xl transition-shadow border border-border text-center">
+            <img
+              src="https://cdn.b12.io/client_media/PSlJIrsc/ae455f53-1217-11f1-b344-0242ac110002-nNdAz-x_pMYD1EWFUCjTK.jpg"
+              alt="United Kingdom flag"
+              class="w-16 h-16 sm:w-24 sm:h-24 mx-auto mb-2 sm:mb-4"
+            />
+            <h3 class="text-base sm:text-lg font-bold text-foreground mb-1 sm:mb-2">UK</h3>
+            <p class="text-xs sm:text-sm text-muted-foreground mb-2 sm:mb-4 hidden sm:block">Historic universities with global recognition</p>
+            <a href="/#contact" class="text-primary font-semibold hover:text-primary/80 transition-colors text-xs sm:text-sm">Explore →</a>
+          </div>
+
+          <!-- More Destinations -->
+          <div class="bg-card rounded-lg sm:rounded-xl p-4 sm:p-6 shadow-md hover:shadow-lg sm:hover:shadow-xl transition-shadow border border-border text-center flex flex-col justify-center">
+            <h3 class="text-base sm:text-lg font-bold text-foreground mb-1 sm:mb-2">+ More</h3>
+            <p class="text-xs sm:text-sm text-muted-foreground mb-2 sm:mb-4 hidden sm:block">Germany, France, Singapore</p>
+            <a href="/#contact" class="text-primary font-semibold hover:text-primary/80 transition-colors text-xs sm:text-sm">Explore →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="py-12 sm:py-16 md:py-32 bg-background">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10 sm:mb-16">
+          <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-3 sm:mb-4">Your Study Abroad Journey</h2>
+          <p class="text-xs sm:text-base md:text-lg text-muted-foreground max-w-2xl mx-auto px-2">
+            Follow our proven five-step process to achieve your goals
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-3">
+          <!-- Step 1 -->
+          <div class="flex flex-col items-center text-center">
+            <div class="w-16 h-16 sm:w-20 sm:h-20 bg-primary text-primary-foreground rounded-full flex items-center justify-center font-bold text-lg sm:text-2xl mb-3 sm:mb-4">
+              <img
+                src="https://cdn.b12.io/client_media/PSlJIrsc/ae467c90-1217-11f1-91ff-0242ac110002-ExiRIKAl8h6iGFAnDYsl8.jpg"
+                alt="Step 1"
+                class="w-full h-full"
+              />
+            </div>
+            <h3 class="text-base sm:text-lg font-bold text-foreground mb-1 sm:mb-2">Consultation</h3>
+            <p class="text-xs sm:text-sm text-muted-foreground">Discuss your goals and background.</p>
+          </div>
+
+          <!-- Arrow -->
+          <div class="hidden lg:flex items-center justify-center">
+            <div class="text-2xl sm:text-3xl text-primary hidden lg:block">→</div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="flex flex-col items-center text-center">
+            <div class="w-16 h-16 sm:w-20 sm:h-20 bg-primary text-primary-foreground rounded-full flex items-center justify-center font-bold text-lg sm:text-2xl mb-3 sm:mb-4">
+              <img
+                src="https://cdn.b12.io/client_media/PSlJIrsc/ae54f678-1217-11f1-9496-0242ac110002-BmP2oWt7tlnLbjKwF2qtg.jpg"
+                alt="Step 2"
+                class="w-full h-full"
+              />
+            </div>
+            <h3 class="text-base sm:text-lg font-bold text-foreground mb-1 sm:mb-2">Course Selection</h3>
+            <p class="text-xs sm:text-sm text-muted-foreground">Find your best-fit universities.</p>
+          </div>
+
+          <!-- Arrow -->
+          <div class="hidden lg:flex items-center justify-center">
+            <div class="text-2xl sm:text-3xl text-primary hidden lg:block">→</div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="flex flex-col items-center text-center">
+            <div class="w-16 h-16 sm:w-20 sm:h-20 bg-primary text-primary-foreground rounded-full flex items-center justify-center font-bold text-lg sm:text-2xl mb-3 sm:mb-4">
+              <img
+                src="https://cdn.b12.io/client_media/PSlJIrsc/ae425988-1217-11f1-801c-0242ac110002-j_e8SkScSp0XtEisBLDPU.jpg"
+                alt="Step 3"
+                class="w-full h-full"
+              />
+            </div>
+            <h3 class="text-base sm:text-lg font-bold text-foreground mb-1 sm:mb-2">Applications</h3>
+            <p class="text-xs sm:text-sm text-muted-foreground">Complete application support.</p>
+          </div>
+
+          <!-- Arrow -->
+          <div class="hidden lg:flex items-center justify-center">
+            <div class="text-2xl sm:text-3xl text-primary hidden lg:block">→</div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="flex flex-col items-center text-center">
+            <div class="w-16 h-16 sm:w-20 sm:h-20 bg-primary text-primary-foreground rounded-full flex items-center justify-center font-bold text-lg sm:text-2xl mb-3 sm:mb-4">
+              <img
+                src="https://cdn.b12.io/client_media/PSlJIrsc/ae68ca83-1217-11f1-822e-0242ac110002-baGCRsh3TWegias1iGBgx.jpg"
+                alt="Step 4"
+                class="w-full h-full"
+              />
+            </div>
+            <h3 class="text-base sm:text-lg font-bold text-foreground mb-1 sm:mb-2">Visa & Admission</h3>
+            <p class="text-xs sm:text-sm text-muted-foreground">Visa and final preparations.</p>
+          </div>
+
+          <!-- Arrow -->
+          <div class="hidden lg:flex items-center justify-center">
+            <div class="text-2xl sm:text-3xl text-primary hidden lg:block">→</div>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="flex flex-col items-center text-center">
+            <div class="w-16 h-16 sm:w-20 sm:h-20 bg-primary text-primary-foreground rounded-full flex items-center justify-center font-bold text-lg sm:text-2xl mb-3 sm:mb-4">
+              <img
+                src="https://cdn.b12.io/client_media/PSlJIrsc/ae740dc6-1217-11f1-876b-0242ac110002-AiqyIlnDvyBHYrNulhxMR.jpg"
+                alt="Step 5"
+                class="w-full h-full"
+              />
+            </div>
+            <h3 class="text-base sm:text-lg font-bold text-foreground mb-1 sm:mb-2">Pre-Departure</h3>
+            <p class="text-xs sm:text-sm text-muted-foreground">Support and career guidance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-12 sm:py-16 md:py-32 bg-gradient-to-br from-accent/5 to-primary/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10 sm:mb-16">
+          <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-3 sm:mb-4">Student Success Stories</h2>
+          <p class="text-xs sm:text-base md:text-lg text-muted-foreground max-w-2xl mx-auto px-2">
+            Hear from students who achieved their dreams
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
+          <!-- Testimonial 1 -->
+          <div class="bg-card rounded-lg sm:rounded-2xl p-5 sm:p-8 shadow-md sm:shadow-lg border border-border">
+            <div class="flex items-center mb-3 sm:mb-4">
+              <div class="text-accent text-lg sm:text-2xl">★★★★★</div>
+            </div>
+            <p class="text-xs sm:text-base text-foreground mb-4 sm:mb-6 italic">
+              "Avarian Global Network made my dream of studying in Canada a reality. Their team was supportive every step of the way!"
+            </p>
+            <div>
+              <p class="font-bold text-foreground text-sm sm:text-base">Sarah Ahmed</p>
+              <p class="text-muted-foreground text-xs sm:text-sm">University of Toronto, Canada</p>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="bg-card rounded-lg sm:rounded-2xl p-5 sm:p-8 shadow-md sm:shadow-lg border border-border">
+            <div class="flex items-center mb-3 sm:mb-4">
+              <div class="text-accent text-lg sm:text-2xl">★★★★★</div>
+            </div>
+            <p class="text-xs sm:text-base text-foreground mb-4 sm:mb-6 italic">
+              "The guidance was exceptional. They helped me prepare a strong application and navigate the complex US visa process!"
+            </p>
+            <div>
+              <p class="font-bold text-foreground text-sm sm:text-base">Rajesh Kumar</p>
+              <p class="text-muted-foreground text-xs sm:text-sm">Stanford University, USA</p>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="bg-card rounded-lg sm:rounded-2xl p-5 sm:p-8 shadow-md sm:shadow-lg border border-border">
+            <div class="flex items-center mb-3 sm:mb-4">
+              <div class="text-accent text-lg sm:text-2xl">★★★★★</div>
+            </div>
+            <p class="text-xs sm:text-base text-foreground mb-4 sm:mb-6 italic">
+              "From start to finish, their expertise and personalized approach made all the difference in my journey."
+            </p>
+            <div>
+              <p class="font-bold text-foreground text-sm sm:text-base">Emma Wilson</p>
+              <p class="text-muted-foreground text-xs sm:text-sm">University of Melbourne, Australia</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-12 sm:py-16 md:py-32 bg-background">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12 items-center">
+          <!-- Left: Text Content -->
+          <div>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4 sm:mb-6">Why Choose Us?</h2>
+            <p class="text-sm sm:text-base md:text-lg text-muted-foreground mb-4 sm:mb-6">
+              We are a premier education consultancy with a dedicated team of experts committed to ensuring a smooth and successful study abroad journey for every student.
+            </p>
+            <ul class="space-y-3 sm:space-y-4">
+              <li class="flex gap-3 sm:gap-4">
+                <span class="text-accent text-xl sm:text-2xl flex-shrink-0">✓</span>
+                <div>
+                  <p class="font-bold text-foreground text-sm sm:text-base">Expert Consultants</p>
+                  <p class="text-muted-foreground text-xs sm:text-sm">Years of experience in international education</p>
+                </div>
+              </li>
+              <li class="flex gap-3 sm:gap-4">
+                <span class="text-accent text-xl sm:text-2xl flex-shrink-0">✓</span>
+                <div>
+                  <p class="font-bold text-foreground text-sm sm:text-base">Personalized Approach</p>
+                  <p class="text-muted-foreground text-xs sm:text-sm">Tailored guidance for your unique goals</p>
+                </div>
+              </li>
+              <li class="flex gap-3 sm:gap-4">
+                <span class="text-accent text-xl sm:text-2xl flex-shrink-0">✓</span>
+                <div>
+                  <p class="font-bold text-foreground text-sm sm:text-base">Global Network</p>
+                  <p class="text-muted-foreground text-xs sm:text-sm">Partnerships with top universities</p>
+                </div>
+              </li>
+              <li class="flex gap-3 sm:gap-4">
+                <span class="text-accent text-xl sm:text-2xl flex-shrink-0">✓</span>
+                <div>
+                  <p class="font-bold text-foreground text-sm sm:text-base">Complete Support</p>
+                  <p class="text-muted-foreground text-xs sm:text-sm">From consultation through pre-departure</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right: Image -->
+          <div class="relative mt-8 sm:mt-0">
+            <img
+              src="https://cdn.b12.io/client_media/PSlJIrsc/b012ac2c-1217-11f1-b832-0242ac110002-Qamu1uFfbYv35kdfFDjIk.jpg"
+              alt="Team consultants with world map"
+              class="w-full h-auto rounded-xl sm:rounded-2xl shadow-lg sm:shadow-2xl"
+            />
+            <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-primary/10 to-transparent rounded-xl sm:rounded-2xl"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-12 sm:py-16 md:py-32 bg-gradient-to-br from-primary to-primary/90">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12 items-start">
+          <!-- Left: Heading -->
+          <div>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-primary-foreground mb-4 sm:mb-6">Ready to Begin?</h2>
+            <p class="text-sm sm:text-base md:text-lg text-primary-foreground/90 mb-6 sm:mb-8">
+              Book a free consultation and let our dedicated team of experts guide your study abroad journey.
+            </p>
+            <div class="space-y-3 sm:space-y-4">
+              <p class="text-xs sm:text-sm text-primary-foreground/80 flex items-center gap-2 sm:gap-3">
+                <span class="text-lg sm:text-2xl">📧</span> <span class="break-all">info@avarianglobal.com</span>
+              </p>
+              <p class="text-xs sm:text-sm text-primary-foreground/80 flex items-center gap-2 sm:gap-3">
+                <span class="text-lg sm:text-2xl">📞</span> +1 (234) 567-890
+              </p>
+            </div>
+          </div>
+
+          <!-- Right: Form -->
+          <div class="bg-card rounded-xl sm:rounded-2xl p-5 sm:p-8 shadow-lg sm:shadow-2xl">
+            <form data-form-id="20a6a489-9c19-45a1-8555-2f12abc05b61" class="space-y-4 sm:space-y-6">
+              <div>
+                <label for="full_name" class="block text-xs sm:text-sm font-semibold text-foreground mb-1 sm:mb-2">
+                  Full Name <span class="text-accent">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="full_name"
+                  name="full_name"
+                  required
+                  class="w-full px-3 sm:px-4 py-2 sm:py-3 text-sm rounded-lg border border-border bg-background text-foreground placeholder-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
+                  placeholder="Your full name"
+                />
+              </div>
+
+              <div>
+                <label for="email_address" class="block text-xs sm:text-sm font-semibold text-foreground mb-1 sm:mb-2">
+                  Email Address <span class="text-accent">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="email_address"
+                  name="email_address"
+                  required
+                  class="w-full px-3 sm:px-4 py-2 sm:py-3 text-sm rounded-lg border border-border bg-background text-foreground placeholder-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
+                  placeholder="your@email.com"
+                />
+              </div>
+
+              <div>
+                <label for="phone_number" class="block text-xs sm:text-sm font-semibold text-foreground mb-1 sm:mb-2">
+                  Phone Number <span class="text-accent">*</span>
+                </label>
+                <input
+                  type="tel"
+                  id="phone_number"
+                  name="phone_number"
+                  required
+                  class="w-full px-3 sm:px-4 py-2 sm:py-3 text-sm rounded-lg border border-border bg-background text-foreground placeholder-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
+                  placeholder="+1 (234) 567-8900"
+                />
+              </div>
+
+              <div>
+                <label for="preferred_destination" class="block text-xs sm:text-sm font-semibold text-foreground mb-1 sm:mb-2">
+                  Preferred Destination <span class="text-accent">*</span>
+                </label>
+                <select
+                  id="preferred_destination"
+                  name="preferred_destination"
+                  required
+                  class="w-full px-3 sm:px-4 py-2 sm:py-3 text-sm rounded-lg border border-border bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
+                >
+                  <option value="">Select a destination</option>
+                  <option value="Australia">Australia</option>
+                  <option value="Canada">Canada</option>
+                  <option value="United States">United States</option>
+                  <option value="United Kingdom">United Kingdom</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="message" class="block text-xs sm:text-sm font-semibold text-foreground mb-1 sm:mb-2">
+                  Message
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="3"
+                  class="w-full px-3 sm:px-4 py-2 sm:py-3 text-sm rounded-lg border border-border bg-background text-foreground placeholder-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
+                  placeholder="Tell us about your goals..."
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full px-6 sm:px-8 py-2.5 sm:py-3 text-sm sm:text-base rounded-lg bg-primary text-primary-foreground font-semibold hover:bg-primary/90 transition-colors"
+              >
+                Book Consultation
+              </button>
+            </form>
+
+            <div id="b12-form-done-20a6a489-9c19-45a1-8555-2f12abc05b61" class="hidden mt-4 sm:mt-6 p-3 sm:p-4 bg-green-50 border border-green-200 rounded-lg text-green-800 text-sm">
+              <p class="font-semibold">Success!</p>
+              <p>Thank you for booking. Our team will contact you shortly.</p>
+            </div>
+            <div id="b12-form-error-20a6a489-9c19-45a1-8555-2f12abc05b61" class="hidden mt-4 sm:mt-6 p-3 sm:p-4 bg-red-50 border border-red-200 rounded-lg text-red-800 text-sm">
+              <p class="font-semibold">Error</p>
+              <p>There was an issue. Please try again.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <Footer />
+
+    <RequiredB12FooterScripts />
+  </body>
+</html>

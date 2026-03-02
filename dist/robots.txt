@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://avarian-global-network-staging.b12sites.com/sitemap-index.xml
